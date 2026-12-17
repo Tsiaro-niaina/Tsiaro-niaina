@@ -3,17 +3,18 @@
 <desc id="description">Fly-in — drone routing simulation. Tranokely — architectural model. Trash Bot — robotics.</desc>
 <style>
   :root {
-    --color-ink: #202620;
-    --color-ivory: #F4F3E9;
-    --color-lobster: #FF5C5C;
-    --color-sage: #D6DACC;
-    --color-straw: #D9CDA6;
-    fill: var(--color-ink);
+    --color-midnight: #101C40;
+    --color-snow: #F6F9FF;
+    --color-cobalt: #2546CE;
+    --color-sky: #9DD8FF;
+    --color-lilac: #C7BBFF;
+    --color-sun: #FFDA67;
+    fill: var(--color-midnight);
     font: bold 12.65px monospace;
     letter-spacing: 1.265px;
   }
-  .accent { fill: var(--color-lobster); }
-  .rule { stroke: var(--color-ink); }
+  .accent { fill: var(--color-cobalt); }
+  .rule { stroke: var(--color-midnight); }
   .number { font-size: 22px; }
   .name { font: bold 29.7px Arial, sans-serif; letter-spacing: -1.48px; }
   @media (prefers-reduced-motion: no-preference) {
@@ -27,14 +28,14 @@
     from { transform: translateY(-243px); }
   }
 </style>
-<rect width="1100" height="575" fill="var(--color-ivory)"/>
+<rect width="1100" height="575" fill="var(--color-snow)"/>
 <path class="rule" d="M22 47.5H1078M22 559.5H1078"/>
 <text x="22" y="34">+ FIG. 03 / PERSONAL WORKSHOP</text>
 <text x="1078" y="34" text-anchor="end">03 PROJECTS +</text>
 <text x="22" y="120" style="font:bold 66px Arial,sans-serif;letter-spacing:-4.29px">Things <tspan style="font:italic 66px Georgia,serif">I’ve</tspan> Built<tspan class="accent">.</tspan></text>
 <g transform="translate(22 158)">
   <g class="folder" style="--delay:0ms">
-    <path fill="var(--color-sage)" d="M0 8Q0 0 8 0H66L88 38H472q8 0 8 8V371q0 8 -8 8H8q-8 0 -8 -8Z"/>
+    <path fill="var(--color-lilac)" d="M0 8Q0 0 8 0H66L88 38H472q8 0 8 8V371q0 8 -8 8H8q-8 0 -8 -8Z"/>
     <text class="accent number" x="11" y="28">01</text>
     <clipPath id="frame0"><rect width="458" height="242"/></clipPath>
     <g transform="translate(11 49)">
@@ -49,7 +50,7 @@
 </g>
 <g transform="translate(513 158)">
   <g class="folder" style="--delay:210ms">
-    <path fill="var(--color-sage)" d="M0 8Q0 0 8 0H66L88 38H344q8 0 8 8V371q0 8 -8 8H8q-8 0 -8 -8Z"/>
+    <path fill="var(--color-sky)" d="M0 8Q0 0 8 0H66L88 38H344q8 0 8 8V371q0 8 -8 8H8q-8 0 -8 -8Z"/>
     <text class="accent number" x="11" y="28">02</text>
     <clipPath id="frame1"><rect width="330" height="242"/></clipPath>
     <g transform="translate(11 49)">
@@ -64,7 +65,7 @@
 </g>
 <g transform="translate(876 158)">
   <g class="folder" style="--delay:420ms">
-    <path fill="var(--color-straw)" d="M0 8Q0 0 8 0H66L88 38H194q8 0 8 8V371q0 8 -8 8H8q-8 0 -8 -8Z"/>
+    <path fill="var(--color-sun)" d="M0 8Q0 0 8 0H66L88 38H194q8 0 8 8V371q0 8 -8 8H8q-8 0 -8 -8Z"/>
     <text class="accent number" x="11" y="28">03</text>
     <clipPath id="frame2"><rect width="180" height="242"/></clipPath>
     <g transform="translate(11 49)">

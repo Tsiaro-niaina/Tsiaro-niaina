@@ -4,21 +4,19 @@
 <!-- Monochrome paths from Simple Icons 11.15.0 (CC0), except SQL. -->
 <style>
   :root {
-    --color-ivory: #F4F3E9;
-    --color-sage: #D6DACC;
-    --color-lichen: #A5B09A;
-    --color-moss: #46533F;
-    --color-ink: #202620;
-    --color-straw: #D9CDA6;
-    --color-mist: #C5D3D2;
-    --color-clay: #D9BFAE;
-    --color-lobster: #FF5C5C;
-    fill: var(--color-ink);
+    --color-midnight: #101C40;
+    --color-snow: #F6F9FF;
+    --color-cobalt: #2546CE;
+    --color-sky: #9DD8FF;
+    --color-lilac: #C7BBFF;
+    --color-sun: #FFDA67;
+    --color-mint: #8EEADB;
+    fill: var(--color-midnight);
     font: bold 13px monospace;
     letter-spacing: 1.5px;
   }
-  .accent { fill: var(--color-lobster); }
-  .rule { fill: none; stroke: var(--color-ink); }
+  .accent { fill: var(--color-cobalt); }
+  .rule { fill: none; stroke: var(--color-midnight); }
   .card { font: 900 22px Arial, sans-serif; letter-spacing: .6px; text-anchor: middle; }
   .number { font: bold 24px monospace; letter-spacing: -1px; }
   @media (prefers-reduced-motion: no-preference) {
@@ -33,22 +31,22 @@
 </style>
 <defs>
   <g id="template">
-    <path d="M0 0H211L226 15V160H0Z" fill="var(--paper)" stroke="var(--color-ink)"/>
+    <path d="M0 0H211L226 15V160H0Z" fill="var(--paper)" stroke="var(--color-midnight)"/>
     <g opacity=".46" class="rule" stroke-width=".75">
       <path class="guide" d="M113 6V132M40 74H186M49 24H177M49 124H177M62 12V133M164 12V133"/>
       <circle cx="113" cy="74" r="56" stroke-dasharray="4 4"/>
     </g>
   </g>
 </defs>
-<rect width="1200" height="460" fill="var(--color-ivory)"/>
+<rect width="1200" height="460" fill="var(--color-snow)"/>
 <path class="rule" d="M13 18H29M21 10V26M1171 18H1187M1179 10V26M320 18H1070M13 445H29M21 437V453M1171 445H1187M1179 437V453M39 445H1161"/>
 <text x="40" y="23">FIG. 02 / PERSONAL WORKSHOP</text>
 <text x="1158" y="23" text-anchor="end">10 TOOLS</text>
 <text x="26" y="80" style="font:italic 62px Georgia,serif;letter-spacing:-4px">My</text>
-<text x="114" y="80" style="font:900 62px Arial,sans-serif;letter-spacing:-3px;stroke:var(--color-ink);stroke-width:2" textLength="220" lengthAdjust="spacingAndGlyphs">Toolbox</text>
+<text x="114" y="80" style="font:900 62px Arial,sans-serif;letter-spacing:-3px;stroke:var(--color-midnight);stroke-width:2" textLength="220" lengthAdjust="spacingAndGlyphs">Toolbox</text>
 <circle cx="345" cy="73" r="7" class="accent"/>
 <g transform="translate(19 102)">
-  <g class="card" style="--paper:var(--color-mist);--delay:0ms">
+  <g class="card" style="--paper:var(--color-sky);--delay:0ms">
     <use href="#template"/>
     <text class="number accent" x="23" y="27">01</text>
     <g transform="translate(65 26) scale(4)">
@@ -58,7 +56,7 @@
   </g>
 </g>
 <g transform="translate(253 102)">
-  <g class="card" style="--paper:var(--color-straw);--delay:110ms">
+  <g class="card" style="--paper:var(--color-lilac);--delay:110ms">
     <use href="#template"/>
     <text class="number accent" x="23" y="27">02</text>
     <g transform="translate(65 26) scale(4)">
@@ -68,7 +66,7 @@
   </g>
 </g>
 <g transform="translate(487 102)">
-  <g class="card" style="--paper:var(--color-sage);--delay:220ms">
+  <g class="card" style="--paper:var(--color-sun);--delay:220ms">
     <use href="#template"/>
     <text class="number accent" x="23" y="27">03</text>
     <g transform="translate(65 26) scale(4)">
@@ -78,7 +76,7 @@
   </g>
 </g>
 <g transform="translate(721 102)">
-  <g class="card" style="--paper:var(--color-clay);--delay:330ms">
+  <g class="card" style="--paper:var(--color-mint);--delay:330ms">
     <use href="#template"/>
     <text class="number accent" x="23" y="27">04</text>
     <g transform="translate(65 26) scale(4)">
@@ -88,7 +86,7 @@
   </g>
 </g>
 <g transform="translate(955 102)">
-  <g class="card" style="--paper:var(--color-mist);--delay:440ms">
+  <g class="card" style="--paper:var(--color-sky);--delay:440ms">
     <use href="#template"/>
     <text class="number accent" x="23" y="27">05</text>
     <g transform="translate(65 26) scale(4)">
@@ -98,7 +96,7 @@
   </g>
 </g>
 <g transform="translate(19 271)">
-  <g class="card" style="--paper:var(--color-mist);--delay:550ms">
+  <g class="card" style="--paper:var(--color-sun);--delay:550ms">
     <use href="#template"/>
     <text class="number accent" x="23" y="27">06</text>
     <g transform="translate(65 26) scale(4)">
@@ -108,7 +106,7 @@
   </g>
 </g>
 <g transform="translate(253 271)">
-  <g class="card" style="--paper:var(--color-straw);--delay:660ms">
+  <g class="card" style="--paper:var(--color-sky);--delay:660ms">
     <use href="#template"/>
     <text class="number accent" x="23" y="27">07</text>
     <g transform="translate(65 26) scale(4)">
@@ -118,7 +116,7 @@
   </g>
 </g>
 <g transform="translate(487 271)">
-  <g class="card" style="--paper:var(--color-sage);--delay:770ms">
+  <g class="card" style="--paper:var(--color-mint);--delay:770ms">
     <use href="#template"/>
     <text class="number accent" x="23" y="27">08</text>
     <g transform="translate(65 26) scale(4)">
@@ -128,7 +126,7 @@
   </g>
 </g>
 <g transform="translate(721 271)">
-  <g class="card" style="--paper:var(--color-clay);--delay:880ms">
+  <g class="card" style="--paper:var(--color-lilac);--delay:880ms">
     <use href="#template"/>
     <text class="number accent" x="23" y="27">09</text>
     <g transform="translate(65 26) scale(4)">
@@ -138,7 +136,7 @@
   </g>
 </g>
 <g transform="translate(955 271)">
-  <g class="card" style="--paper:var(--color-mist);--delay:990ms">
+  <g class="card" style="--paper:var(--color-sun);--delay:990ms">
     <use href="#template"/>
     <text class="number accent" x="23" y="27">10</text>
     <g transform="translate(65 26) scale(4)">
