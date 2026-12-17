@@ -1,20 +1,11 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=E0405A&height=200&section=header&text=Randy%20Mandimbisoa&fontColor=ffffff&fontSize=60" width="100%" />
+<img src="./hero.svg" width="100%" alt="Randy Mandimbisoa — Computer Science Student, Antananarivo, Madagascar. I make things. Sometimes with code.">
 
-<p align="center"><code>Code • Learn • Improve</code></p>
+<img src="./toolbox.svg" width="100%" alt="My Toolbox — C, C++, Python, SQL, Linux, HTML, CSS, JavaScript, React and Git.">
 
-## Moi
+<img src="./projects.svg" width="100%" alt="Things I’ve Built — Fly-in, a drone routing simulation. Tranokely, an architectural model. Trash Bot, a robotics project.">
 
-Je suis Randy, étudiant à 42 Antananarivo.
+<p align="center"><a href="https://github.com/Tsiaro-niaina/fly-in">Explore Fly-in on GitHub ↗</a></p>
 
-## Tech Stack
+<img src="./footer.svg" width="100%" alt="Always a work in progress. Signed Randy.">
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
-![Linux](https://img.shields.io/badge/Linux-222222?style=for-the-badge&logo=linux&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-## Stats GitHub
-
-![Stats](https://github-stats-extended.vercel.app/api?username=Tsiaro-niaina&show_icons=true&theme=dark)
+<p align="center"><a href="mailto:tsiaroniainarandy@gmail.com">tsiaroniainarandy@gmail.com</a></p>
