@@ -22,10 +22,18 @@
   @media (prefers-reduced-motion: no-preference) {
     .card { animation: enter .38s ease-out var(--delay) backwards; }
     .guide { animation: draw .55s ease-out calc(var(--delay) + .12s) backwards; }
-    .logo { animation: enter .35s ease-out calc(var(--delay) + .38s) backwards; }
+    .logo {
+      animation:
+        enter .35s ease-out calc(var(--delay) + .38s) backwards,
+        logoWave 6s ease-in-out calc(2s + var(--delay) + var(--delay)) infinite;
+    }
     .number { animation: reveal .25s ease-out calc(var(--delay) + .62s) backwards; }
   }
   @keyframes enter { from { opacity: 0; transform: translateY(7px); } }
+  @keyframes logoWave {
+    0%, 16%, 100% { transform: translateY(0); }
+    8% { transform: translateY(-1px); }
+  }
   @keyframes draw { from { stroke-dasharray: 0 600; } to { stroke-dasharray: 600 600; } }
   @keyframes reveal { from { opacity: 0; } }
 </style>
